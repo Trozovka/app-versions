@@ -1,6 +1,6 @@
 # App Versions
 
-A tiny public version manifest polled by Trozovka's shipped desktop apps
+A tiny public version manifest polled by John Winsome Munar's shipped desktop apps
 to check for updates.
 
 `simple-pdf-editor` and `simple-photo-video-resizer` are private,
