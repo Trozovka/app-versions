@@ -3,6 +3,8 @@
 A tiny public version manifest polled by John Winsome Munar's shipped desktop apps
 to check for updates.
 
+By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka)
+
 `simple-pdf-editor` and `simple-photo-video-resizer` are private,
 closed-source repos, so a shipped `.exe` can't safely query GitHub's API
 for their latest release directly (private-repo endpoints need auth, and
