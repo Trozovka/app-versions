@@ -1,10 +1,10 @@
 {
   "simple-pdf-editor": {
-    "version": "1.0.1",
-    "url": "https://trozovka.gumroad.com/l/simplepdfeditor"
+    "version": "1.1.0",
+    "url": "https://github.com/Trozovka/simple-pdf-editor-releases/releases/latest"
   },
   "simple-photo-video-resizer": {
-    "version": "1.0.2",
-    "url": "https://trozovka.gumroad.com/l/SimplePhotoVideoResizer"
+    "version": "1.1.0",
+    "url": "https://github.com/Trozovka/simple-photo-video-resizer-releases/releases/latest"
   }
 }
