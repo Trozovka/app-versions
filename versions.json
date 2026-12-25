@@ -1,54 +1,54 @@
 {
     "simple-pdf-editor": {
-        "version": "2.3.1",
+        "version": "2.4.0",
         "url": "https://github.com/Trozovka/carmen-pdf/releases/latest"
     },
     "simple-photo-video-resizer": {
-        "version": "1.5.1",
+        "version": "1.6.0",
         "url": "https://github.com/Trozovka/carmen-resizer/releases/latest"
     },
     "kantan-notes": {
-        "version": "2.4.0",
+        "version": "2.4.1",
         "url": "https://github.com/Trozovka/carmen-sticky-notes/releases/latest"
     },
     "kantan-pdf": {
-        "version": "2.3.1",
+        "version": "2.4.0",
         "url": "https://github.com/Trozovka/carmen-pdf/releases/latest"
     },
     "munar-notes": {
-        "version": "2.4.0",
+        "version": "2.4.1",
         "url": "https://github.com/Trozovka/carmen-sticky-notes/releases/latest"
     },
     "carmen-pdf": {
-        "version": "2.3.1",
+        "version": "2.4.0",
         "url": "https://github.com/Trozovka/carmen-pdf/releases/latest"
     },
     "carmen-resizer": {
-        "version": "1.5.1",
+        "version": "1.6.0",
         "url": "https://github.com/Trozovka/carmen-resizer/releases/latest"
     },
     "carmen-sticky-notes": {
-        "version": "2.4.0",
+        "version": "2.4.1",
         "url": "https://github.com/Trozovka/carmen-sticky-notes/releases/latest"
     },
     "carmen-pdf-linux": {
-        "version": "2.3.1",
+        "version": "2.4.0",
         "url": "https://github.com/Trozovka/carmen-pdf/releases/latest"
     },
     "carmen-resizer-linux": {
-        "version": "1.5.1",
+        "version": "1.6.0",
         "url": "https://github.com/Trozovka/carmen-resizer/releases/latest"
     },
     "carmen-sticky-notes-linux": {
-        "version": "2.4.0",
+        "version": "2.4.1",
         "url": "https://github.com/Trozovka/carmen-sticky-notes/releases/latest"
     },
     "seafarer-cv": {
-        "version": "1.1.1",
+        "version": "1.2.0",
         "url": "https://github.com/Trozovka/seafarer-cv/releases/latest"
     },
     "carmen-sign": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "url": "https://github.com/Trozovka/carmen-sign/releases/latest"
     }
 }
